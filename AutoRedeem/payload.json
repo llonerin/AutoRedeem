@@ -1,0 +1,21 @@
+[
+  {
+    "operationName": "RedeemCustomReward",
+    "variables": {
+      "input": {
+        "channelID": "insert_channel_ID_here",
+        "cost": insert_redeem_cost_here,
+        "prompt": "insert_redeem_description_here",
+        "rewardID": "insert_redeem_ID_here",
+        "title": "insert_redeem_title_here",
+        "transactionID": ""
+      }
+    },
+    "extensions": {
+      "persistedQuery": {
+        "version": 1,
+        "sha256Hash": "d56249a7adb4978898ea3412e196688d4ac3cea1c0c2dfd65561d229ea5dcc42"
+      }
+    }
+  }
+]
